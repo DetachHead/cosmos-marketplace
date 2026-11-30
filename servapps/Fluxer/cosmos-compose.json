@@ -25,13 +25,6 @@
                     "FLUXER_PUBLIC_SCHEME=http"
                 {/if}
             ],
-            "ports": [
-                "8000:80",
-                "443:443",
-                "443:443/udp",
-                "7881:7881",
-                "7882:7882/udp"
-            ],
             "labels": {
                 "cosmos-force-network-secured": "true",
                 "cosmos-auto-update": "true",
