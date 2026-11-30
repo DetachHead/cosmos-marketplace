@@ -16,7 +16,7 @@
             "restart": "unless-stopped",
             "environment": [
                 "FLUXER_INSTALL_METHOD=compose",
-                "FLUXER_DOMAIN={RootHostname}"
+                "FLUXER_DOMAIN={Hostnames.{StaticServiceName}.{StaticServiceName}.host}"
                 {if Context.HTTPS}
                     ,"FLUXER_PUBLIC_PORT=443",
                     "FLUXER_PUBLIC_SCHEME=https"
