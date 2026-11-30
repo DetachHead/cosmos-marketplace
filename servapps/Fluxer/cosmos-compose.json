@@ -35,7 +35,7 @@
             "labels": {
                 "cosmos-force-network-secured": "true",
                 "cosmos-auto-update": "true",
-                "cosmos-icon": "https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/fluxer.png"
+                "cosmos-icon": "https://detachhead.github.io/cosmos-marketplace/servapps/Fluxer/icon.png"
             },
             "volumes": [{
                 "source": "fluxer-data",
