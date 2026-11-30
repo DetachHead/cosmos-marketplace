@@ -11,12 +11,12 @@
             "environment": [
                 "FLUXER_INSTALL_METHOD=compose",
                 "FLUXER_DOMAIN={RootHostname}",
-                "FLUXER_PUBLIC_SCHEME={RootProtocol}",
+                "FLUXER_PUBLIC_SCHEME={RootProtocol}"
                 {if RootProtocol == 'http'}
-                    "FLUXER_PUBLIC_PORT=80"
+                ,    "FLUXER_PUBLIC_PORT=80"
                 {/if}
                 {if RootProtocol == 'https'}
-                    "FLUXER_PUBLIC_PORT=443"
+                ,    "FLUXER_PUBLIC_PORT=443"
                 {/if}
             ],
             "ports": [
