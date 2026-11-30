@@ -1,6 +1,6 @@
 {
     "name": "Fluxer",
-    "longDescription": "<p>Fluxer is a free Discord alternative for friends and communities, with text chat, voice and video calls and screen sharing. Its code is open source under the AGPL licence, and anyone can self-host it for free. fluxer.com is run by Fluxer Platform AB, an independent EU company Hampus Kraft founded in Stockholm in 2025. Fluxer is funded by optional purchases and donations, with no ads or investors.< /p>",
+    "longDescription": "<p>Fluxer is a free Discord alternative for friends and communities, with text chat, voice and video calls and screen sharing. Its code is open source under the AGPL licence, and anyone can self-host it for free. fluxer.com is run by Fluxer Platform AB, an independent EU company Hampus Kraft founded in Stockholm in 2025. Fluxer is funded by optional purchases and donations, with no ads or investors.</p>",
     "description": "Fluxer is a free and open source chat app for friends and communities, with voice and video calls and screen sharing.",
     "tags": ["social", "self-hosted"],
     "repository": "https://github.com/fluxerapp/fluxer/",
