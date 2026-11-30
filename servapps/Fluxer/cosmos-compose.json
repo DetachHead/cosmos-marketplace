@@ -1,13 +1,7 @@
 {
     "cosmos-installer": {
-        "form": [
-          {
-            "name": "FLUXER_PUBLIC_PORT",
-            "label": "What port? (80 if http, 443 if https)",
-            "initialValue": "80",
-            "type": "text"
-          }
-        ]},
+        "form": []
+    },
     "minVersion": "0.9.0",
     "services": {
         "{ServiceName}": {
